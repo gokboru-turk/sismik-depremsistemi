@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Untitled</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"><link rel="stylesheet" href="/style.css">
+  </head>
+
+  <body>
+        <div class="dashboard">
+  <header>
+    <h1>🌋 Sismik Deprem Takip Sistemi</h1>
+    <p>AFAD ve Sismik Ağ Verileri Anlık Takip Ekranı</p>
+    <div id="live-indicator"><span class="pulse"></span> Canlı Bağlantı Aktif</div>
+  </header>
+
+  <!-- Öne Çıkan Son Büyük Deprem -->
+  <section class="main-alert" id="latest-earthquake">
+    <h2>Son Deprem</h2>
+    <div class="alert-grid">
+      <div class="stat"><span class="label">Büyüklük:</span> <span id="last-mag" class="val">-</span></div>
+      <div class="stat"><span class="label">Yer:</span> <span id="last-place" class="val">-</span></div>
+      <div class="stat"><span class="label">Derinlik:</span> <span id="last-depth" class="val">-</span></div>
+    </div>
+  </section>
+
+  <!-- Deprem Listesi -->
+  <section class="list-section">
+    <h2>Son 20 Deprem</h2>
+    <div class="table-container">
+      <table>
+        <thead>
+          <tr>
+            <th>Zaman</th>
+            <th>Büyüklük</th>
+            <th>Yer</th>
+            <th>Derinlik (km)</th>
+          </tr>
+        </thead>
+        <tbody id="earthquake-table-body">
+          <!-- Veriler JS ile buraya akacak -->
+        </tbody>
+      </table>
+    </div>
+  </section>
+</div>              >
+    <script src="/script.js"></script>
+  </body>
+
+</html>
